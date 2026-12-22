@@ -1,0 +1,20 @@
+{
+  "name": "سيارات مستودع الكردي ببيلا",
+  "short_name": "مستودع الكردي",
+  "description": "إدارة سيارات المستودع وخزان المازوت: التعبئات والصيانة والتأمين والتنبيهات والتقارير.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0C2A31",
+  "background_color": "#0C2A31",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
